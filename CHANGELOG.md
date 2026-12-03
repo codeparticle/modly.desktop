@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.1.12](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.11...desktop-v0.1.12) (2026-12-02)
+
+### Features
+
+- **Claude Desktop auto-configuration.** The desktop app now wires Claude Desktop through the local proxy automatically. On first run it detects an existing Claude Desktop install, reads the Claude Code OAuth token, and writes a proxy-aware `claude_desktop_config.json` that routes model traffic through Modly. The previous configuration is snapshotted to a sibling backup file so disabling the integration restores it byte-for-byte. See [#572](https://github.com/codeparticle/modly.web/pull/572).
+- **PII redaction with response restoration.** The local proxy's privacy guardrail is now exposed as two independent switches in the local-proxy panel: one to redact PII in outbound prompts (entities become stable placeholders), and a second to restore the real values in the model's response. Restoration uses a per-request mapping captured at redaction time and is only enabled when redaction is on, so the model never sees the real values and the user never sees the placeholders. See [#572](https://github.com/codeparticle/modly.web/pull/572).
+
+### Supporting changes
+
+- End-to-end coverage for the new desktop flows (`desktop-privacy-pii-toggle`, `desktop-privacy-redact-pii-toggle`, `desktop-proxy-restore-pii-response`, `proxy-claude-desktop-gateway`).
+- Rust unit tests for `claude_desktop`, `local_proxy`, and the updater log now feed Desktop e2e credit, filling the `updater_log` coverage gap (MD-1297, [#538](https://github.com/codeparticle/modly.web/pull/538)).
+- CI hardening: the macOS/Linux release workflows no longer race on `latest.json` ([#514](https://github.com/codeparticle/modly.web/pull/514)).
+
+## [0.1.7 – 0.1.11](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.6...desktop-v0.1.11) (2026-11-24 – 2026-12-01)
+
+Auto-updater stabilization cycle. These versions were tagged manually from `main` and are consolidated here because release-please was bypassed during the hotfix loop.
+
+### Bug Fixes
+
+- **desktop:** Show real updater errors + download progress UI ([#495](https://github.com/codeparticle/modly.web/pull/495))
+- **desktop:** Grant explicit `updater:allow-download` + `updater:allow-install` capability permissions ([#499](https://github.com/codeparticle/modly.web/pull/499))
+- **localproxy:** Bundle `tiktoken_ext` encodings in the frozen PyInstaller sidecar, fixing "Unknown encoding cl100k_base" on the first LiteLLM token count ([#500](https://github.com/codeparticle/modly.web/pull/500))
+- **desktop:** Base64-encode the minisign updater pubkey (fixes "Invalid symbol 32, offset 9" during update install) + log updater errors to disk at `~/Library/Logs/one.modly.desktop/updater.log` with 512KB rotation ([#502](https://github.com/codeparticle/modly.web/pull/502))
+
+### Other
+
+- Hourly update polling (down from the Tauri default of once per launch).
+- 0.1.11 shipped purely to validate the end-to-end 0.1.10 → 0.1.11 auto-update cycle ([#509](https://github.com/codeparticle/modly.web/pull/509)).
+
 ## [0.1.6](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.5...desktop-v0.1.6) (2026-11-24)
 
 
