@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.13](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.12...desktop-v0.1.13) (2026-12-09)
+
+
+### Features
+
+* **catalog:** Introduce catalog-driven system map (MVP) ([#577](https://github.com/codeparticle/modly.web/issues/577)) ([609f496](https://github.com/codeparticle/modly.web/commit/609f4961b6ed7f40bd399e639e23cfed6e086916))
+
 ## [0.1.12](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.11...desktop-v0.1.12) (2026-12-02)
 
 ### Features
