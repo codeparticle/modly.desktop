@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.14](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.13...desktop-v0.1.14) (2026-12-10)
+
+
+### Features
+
+* **atlas:** Resolve route mount prefixes in graph.json ([#631](https://github.com/codeparticle/modly.web/issues/631)) ([eb242f1](https://github.com/codeparticle/modly.web/commit/eb242f194920ea546016882dc5bc07e098914713))
+
+
+### Bug Fixes
+
+* **MD-1396:** Persist desktop session token to OS keychain ([#644](https://github.com/codeparticle/modly.web/issues/644)) ([2908bb0](https://github.com/codeparticle/modly.web/commit/2908bb0d2d86dca5a3be5945948d36c7790873a7))
+
 ## [0.1.13](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.12...desktop-v0.1.13) (2026-12-09)
 
 
