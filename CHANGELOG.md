@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.16](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.15...desktop-v0.1.16) (2026-12-14)
+
+
+### Bug Fixes
+
+* **MD-1446:** local-proxy guardrail conversation-scoped PlaceholderMapping fixes cross-turn drift ([#689](https://github.com/codeparticle/modly.web/issues/689)) ([b10fb31](https://github.com/codeparticle/modly.web/commit/b10fb3152bddc74bcdcab4eb4bfd281746a519ab))
+
+
+### Tests
+
+* **MD-1446:** real-LLM mode for local-proxy PII suite validates end-to-end anonymizer round-trip ([#689](https://github.com/codeparticle/modly.web/issues/689)) ([b10fb31](https://github.com/codeparticle/modly.web/commit/b10fb3152bddc74bcdcab4eb4bfd281746a519ab))
+
 ## [0.1.15](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.14...desktop-v0.1.15) (2026-12-11)
 
 
