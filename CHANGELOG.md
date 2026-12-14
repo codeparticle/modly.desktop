@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.15](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.14...desktop-v0.1.15) (2026-12-11)
+
+
+### Features
+
+* **atlas:** By Audit pivot — exposure boundary, secrets, PII class ([#643](https://github.com/codeparticle/modly.web/issues/643)) ([d2b2041](https://github.com/codeparticle/modly.web/commit/d2b20419bc818e058902895b23fca66bfc92ecee))
+
+
+### Bug Fixes
+
+* **billing:** Nest cross-org drill-down at /orgs/[orgId]/billing/[period] (MD-1401) ([#656](https://github.com/codeparticle/modly.web/issues/656)) ([0e61972](https://github.com/codeparticle/modly.web/commit/0e61972aab525ce1072d6c7e72550a5102a51e61))
+* **MD-1395:** Restamp repository files after a partly failed ACL change ([78320fe](https://github.com/codeparticle/modly.web/commit/78320fe694ebcc1792b6875fff510000a1b61fe2))
+
 ## [0.1.14](https://github.com/codeparticle/modly.web/compare/desktop-v0.1.13...desktop-v0.1.14) (2026-12-10)
 
 
